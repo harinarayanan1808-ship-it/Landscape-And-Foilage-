@@ -60,11 +60,12 @@ Steps:
 10. Click Accept to generate objects along the spline.
 
 ## 5. Final Output
+<img width="1418" height="810" alt="Screenshot 2026-12-09 142613" src="https://github.com/user-attachments/assets/fa75bb9c-ce04-4afd-9154-081e8590830d" />
 1. Review the completed landscape.
 2. Check the distribution of trees and foliage.
 3. Verify the PCG-generated objects.
 4. Save the Unreal Engine project.
-<img width="1418" height="810" alt="Screenshot 2026-12-09 142613" src="https://github.com/user-attachments/assets/fa75bb9c-ce04-4afd-9154-081e8590830d" />
+
 
 
 
